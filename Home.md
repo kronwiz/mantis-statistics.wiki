@@ -1,3 +1,5 @@
 # Mantis Statistics Project Wiki
 
-[Images](Images)
+[Installation](Installation)
+
+[Usage](Usage)
